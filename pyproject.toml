@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentlint"
+version = "0.1.0"
+description = "Static analyzer, token-budget profiler, and auto-fixer for AGENTS.md, CLAUDE.md, .cursorrules, and Agent Skills."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Gipppp121" }]
+keywords = ["agents", "agents-md", "claude-md", "codex", "cursor", "linter", "token-budget", "developer-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+agentlint = "agentlint.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Gipppp121/agentlint"
+Repository = "https://github.com/Gipppp121/agentlint"
+Issues = "https://github.com/Gipppp121/agentlint/issues"
+
+[tool.setuptools.packages.find]
+include = ["agentlint*"]
